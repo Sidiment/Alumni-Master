@@ -1,13 +1,11 @@
-# 铝构 · Aluminum Master V9
+# 铝构 · Aluminum Master V10
 
-[发现设计 · Explore](https://sidiment.github.io/Alumni-Master/#discover)　[日光四格书架 · Bookcase](https://sidiment.github.io/Alumni-Master/#design/shelf)
+[发现设计 · Explore](https://sidiment.github.io/Alumni-Master/#discover)　[两层条板鞋架 · Shoe rack](https://sidiment.github.io/Alumni-Master/#entry/w07)　[体验采购 · Try a sample kit](https://sidiment.github.io/Alumni-Master/#demo)
 
-在首页右上角选择中文或 EN。项目、图纸、购物袋、报价和导出文件随语言切换。试试为书架选择商家切割、透明清漆或整板自切，然后在购物袋中加做增高架。选配送地区或上海自提即可试算总价，无需登录。
+首批 12 篇设计导读。每篇标注作者、原文、材料核对范围及动工前须确认的细节。结构示意不能用于加工。清单核对不代表平台打过样、取得图纸再分发许可或能交付套件。
 
-Choose 中文 or EN in the header. Compare cut panels and full sheets, try adding a monitor riser to the same sheet, then choose a region or pickup. Export a demo BOM or an unpriced quote request.
+选择中文或 EN。独立演示区可试算板材、拼板、加工和物流，下载样例清单和询价单。模拟价格不代表供应商报价。无收款、发货或登录。语言、收藏和购物袋仅保存在当前浏览器中。
 
-原型采用模拟人民币价格，未接入支付和发货。概念设计尚未打样，请勿直接下料。语言、收藏和购物袋仅保存在当前浏览器中。
+Explore 12 original summaries with links to the authors’ plans, material checks and open questions. The sketches are illustrations only. The separate procurement demo uses sample projects and simulated pricing. There is no checkout charge or fulfillment.
 
-This is a prototype. All prices are simulated in CNY. No payment or fulfillment. Designs are untested and are not fabrication drawings. Preferences are stored in your browser.
-
-[上一版 · V8](https://sidiment.github.io/Alumni-Master/v8.html)　[线框原型 · V7](https://sidiment.github.io/Alumni-Master/v7.html)
+[上一版 · V9](https://sidiment.github.io/Alumni-Master/v9.html)　[V8](https://sidiment.github.io/Alumni-Master/v8.html)　[V7](https://sidiment.github.io/Alumni-Master/v7.html)
